@@ -1,7 +1,7 @@
 // DSH client half: completion notifications + matching sounds + settings UI.
 // Build wraps this file into the web plugin bundle:
 //   - `React` is provided by the bundle wrapper (require("react"))
-//   - `apply(ctx)` is the plugin entry; inject: ["slots", "timer"] set by the wrapper
+//   - `apply(ctx)` is the plugin entry; inject: ["slots", "std:timer"] set by the wrapper
 //   - completion records are polled from the host endpoint /dsh-notification-center/poll
 // This file is plain JavaScript (no TS/JSX) so it can be bundled as-is.
 

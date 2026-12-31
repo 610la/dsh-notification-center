@@ -18,7 +18,7 @@ const bundle = `window.__ModuleLoader__.load({
 \t\tvar exports = module.exports;
 \t\tconst React = require("react");
 ${client}
-\t\texports.inject = ["slots", "timer"];
+\t\texports.inject = ["slots", "std:timer"];
 \t\texports.apply = apply;
 \t\treturn module.exports;
 \t}
